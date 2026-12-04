@@ -16,6 +16,8 @@
     <PackageReference Include="Syncfusion.PdfViewer.WPF" Version="35.2.12" />
     <PackageReference Include="Syncfusion.SfChat.WPF" Version="35.2.12" />
     <PackageReference Include="Syncfusion.Tools.WPF" Version="35.2.12" />
+	<PackageReference Include="Syncfusion.Markdown" Version="35.2.12" />
+	<PackageReference Include=" Syncfusion.SfMarkdownViewer.wpf" Version="35.2.12" />
     <PackageReference Include="Azure.AI.OpenAI">
       <Version>2.1.0</Version>
     </PackageReference>
@@ -42,6 +44,14 @@
     <Reference Include="PresentationCore" />
     <Reference Include="PresentationFramework" />
   </ItemGroup>
+  
+  <ItemGroup Condition=" '$(TargetFrameworkIdentifier)' == '.NETFramework' ">
+    <Reference Include="System.Speech" />
+  </ItemGroup>
+  <ItemGroup Condition=" '$(TargetFrameworkIdentifier)' != '.NETFramework' ">
+    <PackageReference Include="System.Speech" Version="8.0.0" />
+  </ItemGroup>
+  
   <ItemGroup>
     <ProjectReference Include="../common/syncfusion.demoscommon.wpf_lib_Net462.csproj">
       <Name>syncfusion.demoscommon.wpf_lib</Name>
