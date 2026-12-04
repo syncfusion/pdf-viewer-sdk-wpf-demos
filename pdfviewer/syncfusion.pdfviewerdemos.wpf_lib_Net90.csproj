@@ -16,6 +16,8 @@
     <PackageReference Include="Syncfusion.PdfViewer.WPF" Version="35.2.12" />
     <PackageReference Include="Syncfusion.SfChat.WPF" Version="35.2.12" />
     <PackageReference Include="Syncfusion.Tools.WPF" Version="35.2.12" />
+	<PackageReference Include="Syncfusion.Markdown" Version="35.2.12" />
+	<PackageReference Include=" Syncfusion.SfMarkdownViewer.wpf" Version="35.2.12" />
     <PackageReference Include="Azure.AI.OpenAI">
       <Version>2.1.0</Version>
     </PackageReference>
