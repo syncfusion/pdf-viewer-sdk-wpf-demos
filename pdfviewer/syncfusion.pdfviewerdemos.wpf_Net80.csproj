@@ -36,6 +36,14 @@
     <Reference Include="PresentationCore" />
     <Reference Include="PresentationFramework" />
   </ItemGroup>
+  
+  <ItemGroup Condition=" '$(TargetFrameworkIdentifier)' == '.NETFramework' ">
+    <Reference Include="System.Speech" />
+  </ItemGroup>
+  <ItemGroup Condition=" '$(TargetFrameworkIdentifier)' != '.NETFramework' ">
+    <PackageReference Include="System.Speech" Version="8.0.0" />
+  </ItemGroup>
+  
   <ItemGroup>
     <ProjectReference Include="../common/syncfusion.demoscommon.wpf_lib_Net80.csproj">
       <Name>syncfusion.demoscommon.wpf_lib</Name>
